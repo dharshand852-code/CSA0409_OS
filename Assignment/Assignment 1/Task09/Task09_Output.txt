@@ -1,0 +1,7 @@
+Windows GCC smoke run (MinGW-w64):
+Scenario                  h1       h2       EAT (ns)
+A baseline                  90.00%   99.00%    110.800
+A plus 1% cache hit         91.00%   99.00%     99.820
+A plus 0.1% memory hit      90.00%   99.10%    100.810
+B                           98.00%   99.90%      4.978
+C                           99.00%   99.99%      2.090
