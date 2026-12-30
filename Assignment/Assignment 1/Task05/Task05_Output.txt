@@ -1,0 +1,10 @@
+Windows GCC smoke run (MinGW-w64; buffer sizes 8, 64, 4096):
+buffer 8:
+file: C:\Users\dhars\Documents\Codex\2026-12-30\do\outputs\OS_Assignment1_Repo\Task05\events.log
+lines: 5, bytes: 69, read() calls: 10 (buffer 8 bytes)
+buffer 64:
+file: C:\Users\dhars\Documents\Codex\2026-12-30\do\outputs\OS_Assignment1_Repo\Task05\events.log
+lines: 5, bytes: 69, read() calls: 3 (buffer 64 bytes)
+buffer 4096:
+file: C:\Users\dhars\Documents\Codex\2026-12-30\do\outputs\OS_Assignment1_Repo\Task05\events.log
+lines: 5, bytes: 69, read() calls: 2 (buffer 4096 bytes)
